@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCheck | Symptoms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">MedCheck</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="symptoms.html">Symptoms</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">🌙 Dark mode</button>
+    </header>
+
+    <main class="page">
+        <div class="page-head">
+            <h1>How are you feeling today?</h1>
+            <p>Select the symptoms you want to learn about. This tool gives general educational information only.</p>
+        </div>
+
+        <form class="panel" onsubmit="return false">
+            <div class="search-box">
+                <input type="text" id="symptom-search" placeholder="Search for a symptom..." aria-label="Search for a symptom">
+            </div>
+            <h2>Select your symptoms</h2>
+            <p class="muted">Choose all that apply.</p>
+
+            <div id="symptom-options" class="symptom-options"></div>
+            <p id="no-match" class="muted" hidden>No symptom matches your search.</p>
+
+            <p id="symptom-count">Selected symptoms: 0</p>
+            <div id="alert-slot"></div>
+            <p id="form-message" role="status"></p>
+
+            <div class="actions">
+                <button type="button" id="continue-btn" class="btn">See results →</button>
+                <button type="button" id="reset-btn" class="btn btn-outline">Reset</button>
+            </div>
+
+            <p class="disclaimer">This selection does not provide a diagnosis. Consult a healthcare professional for medical advice.</p>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 MedCheck. Educational project.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCheck | Your results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">MedCheck</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="symptoms.html">Symptoms</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">🌙 Dark mode</button>
+    </header>
+
+    <main class="page">
+        <div class="page-head">
+            <h1>Your results</h1>
+            <p>A summary of the symptoms you selected.</p>
+        </div>
+
+        <div class="panel">
+            <div id="results-root"></div>
+            <p class="disclaimer">MedCheck provides educational information only. This summary is not a medical diagnosis. If you feel unwell or your symptoms persist, consult a healthcare professional.</p>
+            <div class="actions" style="margin-top:20px">
+                <a href="symptoms.html" class="btn">← Edit symptoms</a>
+                <a href="index.html" class="btn btn-outline">Home</a>
+                <button type="button" id="clear-results" class="btn btn-outline">Clear saved symptoms</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 MedCheck. Educational project.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
