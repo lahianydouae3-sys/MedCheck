@@ -4,6 +4,7 @@ const rateLimit = require("express-rate-limit");
 const path = require("path");
 
 const app = express();
+app.set("trust proxy", 1);
 const db = new Database("messages.db");
 
 db.exec(`
